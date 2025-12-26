@@ -1,0 +1,18 @@
+# PYTHON 3.13 COMPATIBLE VERSIONS - FINAL BUILD
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+sqlalchemy>=2.0.35
+pymysql==1.1.0
+cryptography==41.0.7
+pydantic==2.9.2
+pydantic-settings==2.6.1
+python-dotenv==1.0.0
+python-multipart==0.0.6
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+python-jose[cryptography]==3.3.0
+alembic==1.12.1
+twilio==8.2.2
+sendgrid==6.10.0
+google-auth==2.23.4
+requests==2.31.0
